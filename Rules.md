@@ -3,3 +3,4 @@ Here rules on SpiceVM:
 2. No banning or kicking(disconnecting) on SpiceVM AND ON MY ANDROID VMs
 
 To know what's Android VMs and VMOS Free Android VPS go [here]
+(www.google.com)
