@@ -1,1 +1,0 @@
-Welcome to beta Spice Virtual Machines! It's BETA so report any errors at #bugs on our discord!
