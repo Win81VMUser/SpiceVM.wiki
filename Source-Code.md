@@ -1,2 +1,2 @@
 Here you find info about source code for SpiceVM!
-SpiceVM as you know is free and open-source project and anyone can hoat VMs. It's builded on CollabVM 2.0 AND I'M SEARCHING FOR COMPILED SERVER!!! IF SOMEONE HAS COMPILED SERVER PLEASE SEND ME IT!!!
+SpiceVM as you know is free and open-source project and anyone can hoat VMs. It's builded on CollabVM 2.0 so you can download it from code tab on this repository!
