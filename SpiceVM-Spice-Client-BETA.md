@@ -1,1 +1,1 @@
-Welcome to beta Spice Virtual Machines! It's BETA so report any errors at #bugs on our discord! Spice Virtual Machines BETA SPICE CLIENT(SpiceVM BETA-SPICE) is different server, it's not cvm, it's spice client where everyone fights for mouse and having fun on our super funny computers! Sadly we have only 15 minutes per connection(per person) so sorry if you get disconnected :(
+I decided to remove it from SpiceVM cuz i have more storage for VMs
