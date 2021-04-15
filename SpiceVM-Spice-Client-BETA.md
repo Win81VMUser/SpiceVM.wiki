@@ -1,1 +1,0 @@
-I decided to remove it from SpiceVM cuz i have more storage for VMs
