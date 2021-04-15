@@ -1,2 +1,1 @@
-### SpiceVM: VPS IS OFF
-### SpiceXP: DONT LET YOU USE MY WINXP. ITS PRIVATE
+### We have now offical redirection link for SpiceVM: https://spicevm.spicevm.repl.co/
