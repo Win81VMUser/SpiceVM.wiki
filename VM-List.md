@@ -1,10 +1,9 @@
 Current VM list(active):
-1. Tiny7
-2. KolibriOS
+1. Slax
 
 Planning VM list:
-1. Some Linux Distros
-2. Windlws 8 build 8064
+1. Slitaz
+2. Android
 
 UserVMs(list might be different from offical SpiceVM):
 1. Windows 7(USERVM-1)-hosted by NAEM, disabled due server crashing on that vm
