@@ -1,6 +1,7 @@
 Project is currently private but we are using QEMU and CollabVM Server 2.0. Other things like OS, VMs, Hosts, VHosts is PRIVATE!!!
 
 VHosts is Virtual Hosts
+
 Specs of VHosts:
 Mostly 8 gb of ram
 2 cpu cores with VT-X Enabled
