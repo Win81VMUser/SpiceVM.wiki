@@ -3,5 +3,5 @@ Here rules on SpiceVM:
 2. No banning or kicking(disconnecting) on SpiceVM AND ON MY ANDROID VMs
 3. No sending malicious links into chat or on our server
 4. No swearing
-5. No destroying, hacking and DDoSing into my VHost, insta ban if that will be done
+5. No destroying, hacking and DDoSing into my VHost, insta ban if that will be done AND FOREVER END OF SpiceVM AND IT'S SERVICES, FOREVER, NO WAY GO BACK   END-OF-LIFE!!!
 6. Don't ask for Admin, i give u if i want
