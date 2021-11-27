@@ -11,3 +11,4 @@
 ### 07.11.2021 Moved hosting to owner's alt (SpiceVM VPS) and started again beta
 ### 10.11.2021 Compiled cvm 1.x! No more raids!
 ### 12.11.2021 Starting FreeVPS'es on ubuntu server 20.04 vps on vmware! Go and check out what VM you can get for free!
+### 26.11.2021 SpiceVM 1.2.0 released! For more information check out changelog.
