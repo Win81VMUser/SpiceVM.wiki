@@ -9,3 +9,4 @@
 ### Fixes:
 ### 1. Fixed crashing at more VMs.
 ### 2.Fixed bans option.
+### Also we are using now real SpiceNET on our VMs
