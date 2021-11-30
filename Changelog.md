@@ -14,4 +14,4 @@
 ### Changes:
 ### 1. We are now on cvm 1.2.x instead of 2.0!
 ### 2. New hosting! Ubuntu 21.04 with KVM support!
-### Have great time on Spice Virtual Machines and SpiceNET!
+### Have great time on Spice Virtual Machines!
