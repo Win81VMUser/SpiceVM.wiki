@@ -10,3 +10,8 @@
 ### 1. Fixed crashing at more VMs.
 ### 2.Fixed bans option.
 ### Also we are using now real SpiceNET on our VMs
+## SpiceVM 1.2.1 little update but not that little!
+### Changes:
+### 1. We are now on cvm 1.2.x instead of 2.0!
+### 2. New hosting! Ubuntu 21.04 with KVM support!
+### Have great time on Spice Virtual Machines and SpiceNET!
