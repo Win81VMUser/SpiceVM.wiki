@@ -1,1 +1,1 @@
-SpiceVM is free server NO BANS NO KICKING OUT and NO BANNING ON DISCORD SERVER!!! If someone breaking rules, ask me on discord server! Check rules on Rules page on our wiki
+Ask owner or staff at server or community
