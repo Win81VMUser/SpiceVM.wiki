@@ -32,19 +32,19 @@
 ### 4. Windows Aero8 x86
 ### 5. VirusFarmVM Vista
 
-# SpiceVM future updates notify:
+## SpiceVM future updates notify:
 SVM brings up KVM! SVM x KVM available soon!
-# That version apply for whole Spice Virtual Machines
-# As google adds pKVM into android 13 we'll be able to use KVM in our VMs!
-# My device (xiaomi poco f3) is first in compatibile devices xiaomi so check announcements here and our github wiki for more info
-# KVM can run win11 arm64 natively in android 13 too, booted up in 20 secs! It runs real linux arm64 (not proot) booted up in 10 secs, really fast! As its really big feature to virtualization geeks so in SVM it's big update too: SVM 3.1.0 will be released after i get android 13 on my phone!
+### That version apply for whole Spice Virtual Machines
+### As google adds pKVM into android 13 we'll be able to use KVM in our VMs!
+### My device (xiaomi poco f3) is first in compatibile devices xiaomi so check announcements here and our github wiki for more info
+### KVM can run win11 arm64 natively in android 13 too, booted up in 20 secs! It runs real linux arm64 (not proot) booted up in 10 secs, really fast! As its really big feature to virtualization geeks so in SVM it's big update too: SVM 3.1.0 will be released after i get android 13 on my phone!
 # If u have compatibile device and want host vm to server, u can as always host it, just i need vnc portforwaded :)
-# VM host specs:
-# 8 gb LPDDR5 RAM 
-# 256 gb ROM storage
-# CPU: Snapdragon 870 3.20 ghz
+## VM host specs:
+### 8 gb LPDDR5 RAM 
+### 256 gb ROM storage
+### CPU: Snapdragon 870 3.20 ghz
 
 ## WARNING: If u want to use KVM and want x86 vm its NOT POSSIBLE due to host (poco f3) is arm64 device.
 
-# Another improvents to SVM 2.0.0:
+### Another improvents to SVM 2.0.0:
 Added RDP support for VMs to get sound (vbox supported too)
