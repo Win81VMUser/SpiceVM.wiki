@@ -15,6 +15,9 @@
 ### 1. We are now on cvm 1.2.x instead of 2.0!
 ### 2. New hosting! Ubuntu 21.04 with KVM support!
 ### Have great time on Spice Virtual Machines!
+## SpiceVM 3.1.0 Developer Preview 1 has been released!
+### Added AVD (info in wiki page "Android Virtual Devices" and improvements to SVM
+### We're still trying to "build" kernel, it manages whole SpiceVM (SpiceVM Kernel page)
 ## SpiceVM 1.3.0 Biggest update! (codename SVMxmas)
 ### Changes:
 ### 1. Changing server name to SpiceVM XMas.
