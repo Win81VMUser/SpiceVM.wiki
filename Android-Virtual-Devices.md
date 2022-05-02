@@ -11,3 +11,4 @@ Our AVDs have many androids. Here's some of them:
 -Devices available:
 -Any device you want! Samsung, OPPO, Lenovo, Xiaomi, Realme... Just select one from VM Creator!
 Our AVDs have SpiceNET support (like every VM in SpiceVM). They have root access, google services and xposed installed. Everything you need!
+### As of DP2 we got new kernel. We're sorry, kernel doesn't support AVDs, we'll try add support as fast as we can!
