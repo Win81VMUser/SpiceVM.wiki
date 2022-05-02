@@ -16,6 +16,28 @@
 ### 2. New hosting! Ubuntu 21.04 with KVM support!
 ### Have great time on Spice Virtual Machines!
 ## SpiceVM 3.1.0 Developer Preview 1 has been released!
+# We got real kernel! Now i need copy kernel to host and power on server. This is offical Developer Preview 2! Also big thanks for Happy enderman and Slara for making kernel. 
+Some updates from previous versions:
+Both server and Services
+-added kernel: a "manager" of whole servers
+-more stable servers
+-better security
+Server:
+-more stable servers
+-admins/mods have their accounts
+-hosting in cvm 2.0
+-non-admin vms accs
+-added special log module and cvm logging
+Services:
+-special logging module from Kernel
+-added Account System: you need type your username and password to access your VM (login window is showed under ManagerVM)
+-using tmoe's kernel settings, custom VM kernel: for now (idk why i cant change) SLARA-KERNEL, im gonna change it soon
+-non-sudo accounts: no more sudo accounts due to many firmware (Operating System/ROM/container) destructions and some modules have access to host/ManagerVM
+-ability to get into ManagerVM: you need break firmware and while bootloader is trying to load VM, it crashes and loads ManagerVM desktop (inspired by my yoga yab 2 tablet and killing andorid to get into uefi cuz droidboot is dead)
+-AVDs have been disabled due to Kernel isnt supported for now
+-and one more thing: u can noclip out of SpiceVM-Services/SpiceVM to backrooms if u broke firmware and did something in ManagerVM, added to improove security ;)
+
+The Android 13 Beta tests has started! We are closer to get KVM ;)
 ### Added AVD (info in wiki page "Android Virtual Devices" and improvements to SVM
 ### We're still trying to "build" kernel, it manages whole SpiceVM (SpiceVM Kernel page)
 ## SpiceVM 1.3.0 Biggest update! (codename SVMxmas)
