@@ -1,0 +1,4 @@
+Firmware. What's that? In tablets and phones it's OS (Android). Breaking firmware causes brick device. But can we do soft brick? Yes! That's how firmware in owner's tablet works. On lenovo yoga tab 2 you can kill ESP and Android and... you will get in BIOS/EFI! Yes, that's working! It has x86 cpu and can bootup GRUB and linux. Sadly it's old tablet and you can't get it now :(
+But let's move to topic: Firmware of SVM. It's same as phone's/tablet's one but in SpiceVM. There are 2 types of Firmware:
+-VM Firmware: used by your VMs, containers etc. Mostly breaking firmware won't do anything cuz no sudo access but there are exploits (see SpiceVM Kernel and Backrooms pages)
+-Host Firmware: is main Firmware of our Host-ManagerVM. It's an OS with our custom Kernel and all files used for SpiceVM. Termux is our Database, from Host you can access it so that's why it will teleport you to Backrooms, for more info check Database and Termux
