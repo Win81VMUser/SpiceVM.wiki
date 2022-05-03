@@ -1,4 +1,1 @@
-Error. File not found "VM List"
-
-Error code:
-SYSTEM_HAS_BEEN_DELETED :D
+For now only ProotVMs are available: Ubuntu, Debian, Fedora, RaspberryPi, Kali, Alpine, Arch and much more! Desktop Environments: KDE, XFCE4, LXDE, LXQT, gnome-flashback, Openbox, I3, cutefish-de.
