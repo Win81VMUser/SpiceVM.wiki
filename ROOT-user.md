@@ -2,3 +2,5 @@ ROOT is just totally (not) normal cvm user that came to us. Why he hacks and why
 Stay safe :)
 
 ### EDIT: he is nice now, we got him in our side and basically he is good person
+
+### EDIT 2024: i lost everything because of him... all my data..... i deleted SVM once forever (and everything else too....)
